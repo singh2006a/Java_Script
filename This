@@ -1,0 +1,21 @@
+<!-- <!DOCTYPE html>
+<html>
+<body>
+  <center>
+<p id="demo"></p>
+<button onclick="this.innerHTML='I was Clicked!'">Click Me!</button>
+</body>
+</html>
+ -->
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+  <center>
+<p id="demo"></p>
+<button onclick="this.style.display='none'">Click to Remove Me!</button>
+<button onclick="this.style.display='none'">Click to Remove Me!</button>
+</body>
+</html>
