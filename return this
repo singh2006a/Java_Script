@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <center>
+
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML = "This is: " + myFunction();
+
+function myFunction() {
+  return this;
+}
+</script>
+
+
+
+</body>
+</html>
