@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <center>
+
+
+<p id="demo"></p>
+
+<script>
+function multiply(a, b) {
+  return a * b;
+}
+
+document.getElementById("demo").innerHTML = multiply.toString();
+</script>
+
+
+
+</body>
+</html>
