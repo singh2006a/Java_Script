@@ -1,0 +1,26 @@
+<div id="demo"></div>
+<script>
+  class Student{
+    constructor(n,a){
+      this.Name=n;
+      this.Age=a;
+     
+    } set studentName(value){
+      this.Name=value;
+    }
+    get studentName(){
+      return(this.Name);
+    }set studentAge(value){
+      this.Age=value;
+    }
+    get studentAge(){
+      return(this.Age);
+    }
+  }
+  let obj=new Student("Pooja sharma",34);
+  document.getElementById("demo").innerHTML="Name="+obj.studentName+"Age="+obj.studentAge+"<br>";
+  obj.studentName="Rashi Agrawaal"
+  obj.studentAge=23;
+  document.getElementById("demo").innerHTML="Name="+obj.studentName+"Age="+obj.studentAge+"<br>";
+
+</script>
