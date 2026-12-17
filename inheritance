@@ -1,0 +1,28 @@
+<div id="demo"></div>
+<script>
+  class Student{
+    constructor(n,a){
+      this.Name=n;
+      this.Age=a;
+     
+    }
+    show(){
+      return("Name="+this.Name+" Age="+this.Age);
+    }
+  }
+  class Teacher extends Student{
+    constructor(n,a,tn,ts){
+      super(n,a);
+      this.TeacherName=tn;
+      this.TeacherSalary=ts;
+    }
+    display(){
+     return(" Teacher Name="+this.TeacherName+" Teacher salary="+this.TeacherSalary);
+
+    }
+  }
+  let obj=new Teacher("Pooja sharma",16,"Priyanka Gautam",56000);
+  document.getElementById("demo").innerHTML=obj.show()+"<br>";
+  document.getElementById("demo").innerHTML+=obj.display()+"<br>";
+
+</script>
