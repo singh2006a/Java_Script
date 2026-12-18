@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+<p id="demo"></p>
+<script>
+const fruits = ["Banana", "Orange", "Apple","grapes"];
+document.getElementById("demo").innerHTML = fruits.copyWithin(2,0);
+</script>
+</body>
+</html>
+
+///////////////////////////////////////////////////////////////////////////////////////////
+
+<!DOCTYPE html>
+<html>
+<body>
+<p id="demo"></p>
+<script>
+const fruits = ["Banana", "Orange", "Apple"];
+document.getElementById("demo").innerHTML = Array.isArray(fruits);
+</script>
+</body>
+</html>
