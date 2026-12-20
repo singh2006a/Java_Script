@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+<p id="demo"></p>
+<script>
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("demo").innerHTML = fruits.join(" $ ");;
+</script>
+</body>
+</html>
+
+////////////////////////////////////////////////////////////////////////////
+
+<!DOCTYPE html>
+<html>
+<body>
+<p id="demo"></p>
+<script>
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+let myList = fruits.toString();
+document.getElementById("demo").innerHTML = myList;
+</script>
+</body>
+</html>
+
+////////////////////////////////////////////////////////////
+
+<!DOCTYPE html>
+<html>
+<body>
+<p id="demo"></p>
+<script>
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+fruits.length=2;
+document.getElementById("demo").innerHTML = fruits;
+</script>
+</body>
+</html>
+
+//////////////////////////////////////////////////
