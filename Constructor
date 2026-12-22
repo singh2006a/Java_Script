@@ -1,0 +1,15 @@
+<div id="demo"></div>
+<script>
+  class Student{
+    constructor(n,a,s){
+      this.Name=n;
+      this.Age=a;
+      this.Salary=s;
+    }
+    show(){
+      return("Name="+this.Name+" Age="+this.Age+" salary="+this.Salary);
+    }
+  }
+  let obj=new Student("Pooja sharma",34,56000);
+  document.getElementById("demo").innerHTML=obj.show();
+</script>
