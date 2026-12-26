@@ -1,0 +1,135 @@
+////////////////    LINEAR  PLOT  //////////////////////////////
+
+<!DOCTYPE html>
+<html>
+<script src="https://cdn.plot.ly/plotly-4.1.2.min.js"></script>
+<body>
+<div id="myPlot" style="width:100%;max-width:700px"></div>
+<script>
+let exp = "x+17";
+const xValues = [];
+const yValues = [];
+for (let x = 0; x <= 10; x += 1) {
+  yValues.push(eval(exp));
+  xValues.push(x);
+}
+const data = [{
+  x: xValues,
+  y: yValues,
+  mode: "lines",
+  marker:{color:"violet"}
+}];
+const layout = {title: {text: "y = " + exp}};
+Plotly.newPlot("myPlot", data, layout);
+</script>
+</body>
+</html>
+
+/////////////////////////////////////////////////////////////////////////////
+
+ ////////////////  BUBBLE PLOT  //////////////////////////////
+
+<!DOCTYPE html>
+<html>
+<script src="https://cdn.plot.ly/plotly-4.1.2.min.js"></script>
+
+<body>
+<div id="myPlot" style="width:100%;max-width:700px"></div>
+
+<script>
+let exp = "Math.sin(x)";
+
+// Generate values
+const xValues = [10,38,24,68];
+const yValues = [23,34,46,51];
+const trace = {
+  x: xValues,
+  y: yValues,
+  mode:"markers",
+  marker: {
+    color: ['red', 'green', 'blue', 'orange'],
+    size: [20,30,46,55]
+  }
+};
+
+const data = [trace];
+
+const layout = {
+  title: {text: "Plotting Bubbles"}
+};
+
+Plotly.newPlot("myPlot", data, layout);
+</script>
+
+</body>
+</html>
+////////////////////////////////////////////////////////////////////
+
+////////////////// SCATTER //////////////////////////
+<!DOCTYPE html>
+<html>
+<script src="https://cdn.plot.ly/plotly-4.1.2.min.js"></script>
+
+<body>
+<div id="myPlot" style="width:100%;max-width:700px"></div>
+
+<script>
+let exp = "Math.sin(x)";
+
+// Generate values
+const xValues = [10,38,24,68,55,67];
+const yValues = [23,34,46,75,32,51];
+const data = [{
+  x: xValues,
+  y: yValues,
+  mode:"line",
+  type:"scatter"
+}];
+const layout = {
+  xaxis: {range: [5,70], title: {text: "Square Meters"}},
+  yaxis: {range: [20,78], title: {text: "Price in Millions"}},
+  title: {text: "House Prices vs. Size"}
+};
+
+Plotly.newPlot("myPlot", data, layout);
+</script>
+</body>
+</html>
+
+/////////////////////////////////////////////////////////////////////////////////////////
+
+/////////////////////// MARKERS /////////////////////////
+
+<!DOCTYPE html>
+<html>
+<script src="https://cdn.plot.ly/plotly-4.1.2.min.js"></script>
+
+<body>
+<div id="myPlot" style="width:100%;max-width:700px"></div>
+
+<script>
+let exp = "Math.sin(x)";
+
+// Generate values
+const xValues = [10,38,24,68,55,67];
+const yValues = [23,34,46,75,32,51];
+const data = [{
+  x: xValues,
+  y: yValues,
+  mode:"line",
+  type:"markers"
+}];
+
+// Define Layout
+const layout = {
+  xaxis: {range: [5,70], title: {text: "Square Meters"}},
+  yaxis: {range: [20,78], title: {text: "Price in Millions"}},
+  title: {text: "House Prices vs. Size"}
+};
+
+Plotly.newPlot("myPlot", data, layout);
+</script>
+
+</body>
+</html>
+
