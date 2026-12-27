@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<script src="https://cdn.plot.ly/plotly-4.1.2.min.js"></script>
+<body>
+<div id="myPlot" style="width:100%;max-width:700px"></div>
+<script>
+let exp = "Math.sin(x)";
+const xValues = [];
+const yValues = [];
+for (let x = 0; x <= 10; x += 0.1) {
+  xValues.push(x);
+  yValues.push(eval(exp));
+}
+const data = [{x:xValues, y:yValues, mode:"markers",marker:{color:"red"}}];
+const layout = {title: {text: "y = " + exp}};
+Plotly.newPlot("myPlot", data, layout);
+</script>
+</body>
+</html>
+
+//////////////////////////////////////////////////////////////////////////////////////
+
+<!DOCTYPE html>
+<html>
+<script src="https://cdn.plot.ly/plotly-4.1.2.min.js"></script>
+<body>
+<div id="myPlot" style="width:100%;max-width:700px"></div>
+<script>
+let exp = "Math.sin(x)";
+const xValues = [];
+const yValues = [];
+for (let x = 0; x <= 10; x += 0.1) {
+  xValues.push(x);
+  yValues.push(eval(exp));
+}
+const data = [{x:xValues, y:yValues, mode:"lines",marker:{color:"red"}}];
+const layout = {title: {text: "y = " + exp}};
+Plotly.newPlot("myPlot", data, layout);
+</script>
+</body>
+</html>
+
+/////////////////////////////////////////////////////////////////////////////////////
+
